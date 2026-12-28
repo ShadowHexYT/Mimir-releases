@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "id": "aside",
-  "name": "Aside",
+  "id": "mimir",
+  "name": "Mimir",
   "type": "app",
   "description": "Press a key, ask Claude or ChatGPT out loud, and hear the answer over your game or anything else.",
   "author": "Hunter",
@@ -9,7 +9,7 @@
   "installArgs": [
     "/S"
   ],
-  "detectName": "Aside",
+  "detectName": "Mimir",
   "icon": "icon.png",
   "category": "Apps"
 }
