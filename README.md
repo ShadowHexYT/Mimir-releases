@@ -1,10 +1,13 @@
-<p align="center"><img src="icon.png" width="128" alt="Aside"></p>
+<p align="center"><img src="icon.png" width="128" alt="Mimir"></p>
 
-<h1 align="center">Aside</h1>
+<h1 align="center">Mimir</h1>
 <p align="center">Press a key, ask Claude or ChatGPT out loud, hear the answer.</p>
 
-Aside is for the quick question you don't want to open an app for, like what an item does while you're in a game. Ask out
+Mimir is for the quick question you don't want to open an app for, like what an item does while you're in a game. Ask out
 loud, listen, and get back to what you were doing.
+
+Mimir used to be called Aside. If you have Aside, its next update turns it into Mimir and keeps your settings, sign-ins, voices
+and recent chats.
 
 ## How it works
 
@@ -14,17 +17,35 @@ mouse button.
 - **Press F9, ask, and stop talking.** It sends by itself, or press F9 again to send right away. If you'd rather hold the key
   while you talk, change "Key works by" to Hold.
 - The answer is read out loud as it's written, and a small card shows the text. You can turn either one off.
+- Answers are just the answer, usually a few words. Say "explain" when you want more.
 - **Press F9 while it's answering to stop it.** The text stays. Press it once more to ask a follow-up. The card has a Stop
   button too.
 - The card shows only the newest question and answer, and closes 15 seconds after the answer ends. Resting your mouse on it
   holds it open. You can pick 5 to 60 seconds, or keep it open until you close it.
 - Drag the card to any spot on any screen, make its text smaller or larger, and make it see-through.
 - **Ask "what is this?"**, "what am I looking at?" or "take a screenshot" to ask about what's on your screen. You can turn this off.
+- **Pin it.** Ask for "a list of materials for a Gauss minigun and pin it to my screen", or say "pin it" after an answer. Pins stay
+  on your screen, even after a restart. Up to two fit, and a third one replaces the oldest. Say "unpin the materials", "unpin
+  everything", or unpin from the quick panel.
 - Pick a model for Claude and one for ChatGPT under Asking.
 - When a picture helps, it shows with the answer. You can turn pictures off.
 - **Recent** keeps your last 10 chats so you can read them again. Keep up to 50, or none.
 - Shift+F9 opens the quick panel, an optional small overlay for typing a question or changing a setting. Games need to run in
   windowed or borderless mode.
+
+## Things you can say
+
+Press the key and say one of these instead of a question:
+
+| Say | What happens |
+| --- | --- |
+| "Say that again" | Reads the last answer again |
+| "Slower" or "faster" | Changes how fast it talks and reads the answer again |
+| "Shorter" | The same answer in fewer words |
+| "Ask ChatGPT instead" | Sends your last question to the other one |
+| "Switch to Claude" | Uses that one from now on |
+| "Pin it" or "unpin it" | Keeps the answer on your screen, or takes it off |
+| "Never mind" | Closes the card |
 
 ## Two looks
 
@@ -38,10 +59,10 @@ Pick one in setup and switch under More. Both come in dark and light.
 
 Pick Claude or ChatGPT in the window and change it whenever you like. You only need the one you use, and you don't need an API key.
 
-Aside works through the command line apps from Anthropic (`claude`) and OpenAI (`codex`). It starts with the account they're
+Mimir works through the command line apps from Anthropic (`claude`) and OpenAI (`codex`). It starts with the account they're
 already signed in to on your PC, the same one T3 Code uses. Under Account you can log in with a different account that
-only Aside uses, log out, or go back to the PC's own sign-in. None of that changes your other apps. You log in on Anthropic's
-or OpenAI's page in your browser, so Aside never sees your password. Questions count toward the usage limits of your plan.
+only Mimir uses, log out, or go back to the PC's own sign-in. None of that changes your other apps. You log in on Anthropic's
+or OpenAI's page in your browser, so Mimir never sees your password. Questions count toward the usage limits of your plan.
 
 ## The voices
 
@@ -67,6 +88,7 @@ The speech files leave memory when you haven't asked anything for a few minutes.
   "Pictures" to stop it.
 - Your recent chats are saved on your PC as plain text: the last 10, unless you change that. Delete one, clear them all, or turn
   it off under Recent. Recordings and pictures are never saved.
+- What you pin is saved on your PC as plain text until you unpin it. Turning off Recent doesn't change that.
 - An OpenAI key, if you add one, is kept in Windows Credential Manager.
 
 ## Requirements
@@ -79,7 +101,7 @@ The speech files leave memory when you haven't asked anything for a few minutes.
 
 ## Credits
 
-Aside speaks and listens with work other people share:
+Mimir speaks and listens with work other people share:
 
 | What | By | License |
 | --- | --- | --- |
@@ -94,5 +116,5 @@ Aside speaks and listens with work other people share:
 
 ## Install
 
-Download `Aside_x.y.z_x64-setup.exe` from the [releases](https://github.com/ShadowHexYT/Aside-releases/releases/latest).
-Aside updates itself.
+Download `Mimir_x.y.z_x64-setup.exe` from the [releases](https://github.com/ShadowHexYT/Mimir-releases/releases/latest).
+Mimir updates itself.
