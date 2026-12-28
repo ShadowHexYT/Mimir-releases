@@ -16,6 +16,8 @@ mouse button.
 
 - **Press F9, ask, and stop talking.** It sends by itself, or press F9 again to send right away. If you'd rather hold the key
   while you talk, change "Key works by" to Hold.
+- **Say "Hey Mimir"** instead of pressing the key, if you turn that on under Asking. Say your question right after it, or wait for
+  the sound first. It's off until you do, and the key always works.
 - The answer is read out loud as it's written, and a small card shows the text. You can turn either one off.
 - Answers are just the answer, usually a few words. Say "explain" when you want more.
 - **Press F9 while it's answering to stop it.** The text stays. Press it once more to ask a follow-up. The card has a Stop
@@ -48,7 +50,13 @@ Press the key and say one of these instead of a question:
 | "Ask ChatGPT instead" | Sends your last question to the other one |
 | "Switch to Claude" | Uses that one from now on |
 | "Pin it" or "unpin it" | Keeps the answer on your screen, or takes it off |
+| "Set a timer for 10 minutes" | Plays a sound and shows the card when it's up |
+| "Remind me to check the oven in 10 minutes" | The same, with your reminder on the card |
+| "How much time is left?" | Tells you what your timers have left |
+| "Cancel the timer" | Ends it. The quick panel has a button for that too |
 | "Never mind" | Closes the card |
+
+Timers run up to 24 hours, 10 at most. They are only in memory, so closing Mimir ends them.
 
 ## The window
 
@@ -56,6 +64,7 @@ The window is a game with the real card on it, and the settings float on the lef
 Drag the card to where answers should go, or press "Move it on my screen" to place it for real. It comes in dark and light.
 
 The question mark at the top opens Help: things you can say, fixes for common problems, patch notes, and a short tour.
+"Test Mimir" in Help checks your account, speech files, microphone, voice and key one by one. What you say there isn't sent or saved.
 Mimir looks for updates every hour and tells you when one is ready. Nothing is installed until you press the button.
 
 ## Your accounts
@@ -66,6 +75,9 @@ Mimir works through the command line apps from Anthropic (`claude`) and OpenAI (
 already signed in to on your PC, the same one T3 Code uses. Under Accounts you can log in with a different account that
 only Mimir uses, log out, or go back to the PC's own sign-in. None of that changes your other apps. You log in on Anthropic's
 or OpenAI's page in your browser, so Mimir never sees your password. Questions count toward the usage limits of your plan.
+
+If you have neither app, press "Install Claude Code" or "Install Codex" during setup or under Accounts. Mimir downloads the installer
+from Anthropic or OpenAI and runs it, and then you log in. Nothing is installed until you press the button.
 
 ## The voices
 
@@ -81,6 +93,9 @@ The speech files leave memory when you haven't asked anything for a few minutes.
 ## What's private and what isn't
 
 - Your voice is turned into text on your PC. The recording never leaves it and is never saved.
+- "Hey Mimir" is off unless you turn it on. Then your microphone is on all the time, Windows shows it as in use, and Bluetooth
+  headphones can sound worse. Your PC listens for those words by itself and keeps only the last few seconds, in memory. Nothing
+  is sent unless you said them. While it's off, nothing listens and nothing is loaded.
 - The text of your question goes to Anthropic or OpenAI, because that's who answers it. Their own privacy rules apply
   to what they receive. What you write under "About you" goes along with every question.
 - "Know what I'm playing" sends the name of a full-screen game with your question. It doesn't look at other windows.
@@ -99,10 +114,11 @@ The speech files leave memory when you haven't asked anything for a few minutes.
 ## Requirements
 
 - Windows 10 or Windows 11, 64-bit, and a microphone.
-- The Claude or Codex command line app. You only need both if you want to switch between them.
+- Claude Code (about 330 MB) or Codex (about 200 MB), and an account with one of them. Mimir can install either one for you.
 - An internet connection for the answers.
 - A one-time download for listening and speaking: about 555 MB with the most accurate listening file, or about 175 MB with the small
   English one. The small one also shows your words on the card while you talk, so with both it's about 660 MB. The older voices are another 168 MB and 129 MB, only if you pick one.
+  "Hey Mimir" needs another 17 MB, only if you turn it on.
 
 ## Credits
 
@@ -117,6 +133,7 @@ Mimir speaks and listens with work other people share:
 | [Donated voices](https://huggingface.co/kyutai/tts-voices) | Kyutai's voice donations | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) | Supertone | OpenRAIL-M |
 | [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | NVIDIA | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Listening for "Hey Mimir"](https://github.com/k2-fsa/icefall) | k2-fsa | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | k2-fsa | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 
 ## Install
