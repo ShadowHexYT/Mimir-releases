@@ -20,6 +20,9 @@ mouse button.
 - Answers are just the answer, usually a few words. Say "explain" when you want more.
 - **Press F9 while it's answering to stop it.** The text stays. Press it once more to ask a follow-up. The card has a Stop
   button too.
+- **Hold F9 for half a second to talk back and forth.** Mimir listens again after each answer, so you don't press anything between
+  questions. Press F9 to end it, or say "that's all". It also ends after 30 seconds without a word. If "Key works by" is set to Hold,
+  press the key twice quickly instead.
 - The card shows only the newest question and answer, and closes 15 seconds after the answer ends. Resting your mouse on it
   holds it open. You can pick 5 to 60 seconds, or keep it open until you close it.
 - Drag the card to any spot on any screen, make its text smaller or larger, and make it see-through.
@@ -47,20 +50,20 @@ Press the key and say one of these instead of a question:
 | "Pin it" or "unpin it" | Keeps the answer on your screen, or takes it off |
 | "Never mind" | Closes the card |
 
-## Two looks
+## The window
 
-- **Studio** shows the real popup over a game while you change it. Drag it there, or press "Move it on my screen" to place it for real.
-- **Desk unit** is a small piece of audio gear: a key you can press to change it, an amber screen with the last answer, three knobs, and
-  a drawer for everything else.
+The window is a game with the real card on it, and the settings float on the left. Change something and the card shows it right away.
+Drag the card to where answers should go, or press "Move it on my screen" to place it for real. It comes in dark and light.
 
-Pick one in setup and switch under More. Both come in dark and light.
+The question mark at the top opens Help: things you can say, fixes for common problems, patch notes, and a short tour.
+Mimir looks for updates every hour and tells you when one is ready. Nothing is installed until you press the button.
 
 ## Your accounts
 
 Pick Claude or ChatGPT in the window and change it whenever you like. You only need the one you use, and you don't need an API key.
 
 Mimir works through the command line apps from Anthropic (`claude`) and OpenAI (`codex`). It starts with the account they're
-already signed in to on your PC, the same one T3 Code uses. Under Account you can log in with a different account that
+already signed in to on your PC, the same one T3 Code uses. Under Accounts you can log in with a different account that
 only Mimir uses, log out, or go back to the PC's own sign-in. None of that changes your other apps. You log in on Anthropic's
 or OpenAI's page in your browser, so Mimir never sees your password. Questions count toward the usage limits of your plan.
 
@@ -68,7 +71,7 @@ or OpenAI's page in your browser, so Mimir never sees your password. Questions c
 
 Answers are read by one of five natural voices that run on your PC, for free. Ten older ones are there too if you like them better,
 as extra downloads. These are not the voices you hear in the Claude and ChatGPT apps: neither company lets other apps use those with a
-normal sign-in. If you want OpenAI's voices, you can add your own OpenAI API key under Account. OpenAI charges for that separately, and
+normal sign-in. If you want OpenAI's voices, you can add your own OpenAI API key under Accounts. OpenAI charges for that separately, and
 the text of the answer is sent to OpenAI to be spoken.
 
 If a voice says a name wrong, open "Fix how a word sounds" under Voice and write it the way it should sound.
@@ -88,6 +91,8 @@ The speech files leave memory when you haven't asked anything for a few minutes.
   "Pictures" to stop it.
 - Your recent chats are saved on your PC as plain text: the last 10, unless you change that. Delete one, clear them all, or turn
   it off under Recent. Recordings and pictures are never saved.
+- Answers to quick questions in a game are remembered for six hours, in memory only, so asking again is instant. They go when you close
+  Mimir, delete or clear recent chats, or turn Recent off.
 - What you pin is saved on your PC as plain text until you unpin it. Turning off Recent doesn't change that.
 - An OpenAI key, if you add one, is kept in Windows Credential Manager.
 
@@ -97,7 +102,7 @@ The speech files leave memory when you haven't asked anything for a few minutes.
 - The Claude or Codex command line app. You only need both if you want to switch between them.
 - An internet connection for the answers.
 - A one-time download for listening and speaking: about 555 MB with the most accurate listening file, or about 175 MB with the small
-  English one. The older voices are another 168 MB and 129 MB, only if you pick one.
+  English one. The small one also shows your words on the card while you talk, so with both it's about 660 MB. The older voices are another 168 MB and 129 MB, only if you pick one.
 
 ## Credits
 
