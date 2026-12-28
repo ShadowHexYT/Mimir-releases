@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "aside",
+  "name": "Aside",
+  "type": "app",
+  "description": "Press a key, ask Claude or ChatGPT out loud, and hear the answer over your game or anything else.",
+  "author": "Hunter",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "Aside",
+  "category": "Apps"
+}
