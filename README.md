@@ -31,7 +31,7 @@ mouse button.
 - **Ask "what is this?"**, "what am I looking at?" or "take a screenshot" to ask about what's on your screen. You can turn this off.
 - **Pin it.** Ask for "a list of materials for a Gauss minigun and pin it to my screen", or say "pin it" after an answer. Pins stay
   on your screen, even after a restart. Up to two fit, and a third one replaces the oldest. Say "unpin the materials", "unpin
-  everything", or unpin from the quick panel.
+  everything", or unpin from the quick panel. While the quick panel is open, drag a pinned list anywhere on any screen.
 - Pick a model for Claude and one for ChatGPT under Asking.
 - When a picture helps, it shows with the answer. You can turn pictures off.
 - **Recent** keeps your last 10 chats so you can read them again. Keep up to 50, or none.
