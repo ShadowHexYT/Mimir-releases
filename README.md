@@ -12,7 +12,7 @@ and recent chats.
 ## How it works
 
 One key does everything. It starts as F9, and you can change it to almost any key, a combination, or a middle or side
-mouse button.
+mouse button. Left and right Ctrl, Shift, Alt and Win count as different keys, and a right one works by itself.
 
 - **Press F9, ask, and stop talking.** It sends by itself, or press F9 again to send right away. If you'd rather hold the key
   while you talk, change "Key works by" to Hold.
