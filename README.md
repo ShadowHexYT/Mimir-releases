@@ -19,7 +19,8 @@ mouse button.
 - The card shows only the newest question and answer, and closes 15 seconds after the answer ends. Resting your mouse on it
   holds it open. You can pick 5 to 60 seconds, or keep it open until you close it.
 - Drag the card to any spot on any screen, make its text smaller or larger, and make it see-through.
-- **Say "look at my screen"** to ask about what's on it. You can turn this off.
+- **Ask "what is this?"**, "what am I looking at?" or "take a screenshot" to ask about what's on your screen. You can turn this off.
+- Pick a model for Claude and one for ChatGPT under Asking.
 - When a picture helps, it shows with the answer. You can turn pictures off.
 - **Recent** keeps your last 10 chats so you can read them again. Keep up to 50, or none.
 - Shift+F9 opens the quick panel, an optional small overlay for typing a question or changing a setting. Games need to run in
@@ -59,8 +60,9 @@ The speech files leave memory when you haven't asked anything for a few minutes.
 - The text of your question goes to Anthropic or OpenAI, because that's who answers it. Their own privacy rules apply
   to what they receive. What you write under "About you" goes along with every question.
 - "Know what I'm playing" sends the name of a full-screen game with your question. It doesn't look at other windows.
-- A picture of your screen is sent only with a question that asks for it, such as "look at my screen". It shows the whole
-  screen, so check what's open first. Aside never saves it, and the card says "Looked at your screen" when it happened.
+- A picture of your screen is taken only when your words ask for it, such as "what is this?", "what am I looking at?" or "take a
+  screenshot". Claude and ChatGPT can't ask for one. It shows the whole screen, so check what's open first. It goes along with that one
+  question, is never written to your disk, and is gone from memory when the chat closes. The card says "Looked at your screen" when it happened.
 - When an answer comes with a picture, its subject is looked up on Wikipedia and Openverse, so they see that search. Turn off
   "Pictures" to stop it.
 - Your recent chats are saved on your PC as plain text: the last 10, unless you change that. Delete one, clear them all, or turn
