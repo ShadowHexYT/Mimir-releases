@@ -10,5 +10,6 @@
     "/S"
   ],
   "detectName": "Aside",
+  "icon": "icon.png",
   "category": "Apps"
 }
