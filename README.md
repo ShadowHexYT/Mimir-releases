@@ -31,7 +31,7 @@ mouse button. Left and right Ctrl, Shift, Alt and Win count as different keys, a
 - **Ask "what is this?"**, "what am I looking at?" or "take a screenshot" to ask about what's on your screen. You can turn this off.
 - **Pin it.** Ask for "a list of materials for a Gauss minigun and pin it to my screen", or say "pin it" after an answer. Pins stay
   on your screen, even after a restart. Up to two fit, and a third one replaces the oldest. Say "unpin the materials", "unpin
-  everything", or unpin from the quick panel. While the quick panel is open, drag a pinned list anywhere on any screen.
+  everything", or unpin from the quick panel. While the quick panel is open, drag a pinned list anywhere on any screen. Select its title in the panel to check off items or adjust width and opacity.
 - Pick a model for Claude and one for ChatGPT under Asking.
 - When a picture helps, it shows with the answer. You can turn pictures off.
 - **Recent** keeps your last 10 chats so you can read them again. Keep up to 50, or none.
@@ -95,13 +95,14 @@ The speech files leave memory when you haven't asked anything for a few minutes.
 - Your voice is turned into text on your PC. The recording never leaves it and is never saved.
 - "Hey Mimir" is off unless you turn it on. Then your microphone is on all the time, Windows shows it as in use, and Bluetooth
   headphones can sound worse. Your PC listens for those words by itself and keeps only the last few seconds, in memory. Nothing
-  is sent unless you said them. While it's off, nothing listens and nothing is loaded.
+  is sent unless you said them. When off, the wake detector stays unloaded. The separate interruption option opens the microphone during spoken answers. Use headphones to reduce echo.
 - The text of your question goes to Anthropic or OpenAI, because that's who answers it. Their own privacy rules apply
   to what they receive. What you write under "About you" goes along with every question.
 - "Know what I'm playing" sends the name of a full-screen game with your question. It doesn't look at other windows.
 - A picture of your screen is taken only when your words ask for it, such as "what is this?", "what am I looking at?" or "take a
   screenshot". Claude and ChatGPT can't ask for one. It shows the whole screen, so check what's open first. It goes along with that one
-  question, is never written to your disk, and is gone from memory when the chat closes. The card says "Looked at your screen" when it happened.
+  question. Optional screen awareness also recognizes questions like "Should I equip this?" in games. It keeps the last screen
+  in memory for up to five minutes so you can compare it with the next one. The card says "Looked at your screen" when it happened.
 - When an answer comes with a picture, its subject is looked up on Wikipedia and Openverse, so they see that search. Turn off
   "Pictures" to stop it.
 - Your recent chats are saved on your PC as plain text: the last 10, unless you change that. Delete one, clear them all, or turn
@@ -109,6 +110,11 @@ The speech files leave memory when you haven't asked anything for a few minutes.
 - Answers to quick questions in a game are remembered for six hours, in memory only, so asking again is instant. They go when you close
   Mimir, delete or clear recent chats, or turn Recent off.
 - What you pin is saved on your PC as plain text until you unpin it. Turning off Recent doesn't change that.
+- Optional game memory includes up to four earlier exchanges with the same assistant in the same game window. It expires after 30 idle minutes.
+- Auto routing may choose either assistant for new text questions. A retry can share the question, game and instructions with both services.
+- Agent mode is off by default. Say "Have Opus" or "Have Codex" followed by a task. Review the selected text file and task before sending
+  them to the provider. Review the proposed edit before applying it. Jobs cannot run shell commands. Avoid sharing private files or secrets.
+- Exported settings include your instructions and game profiles. They exclude credentials and chat history.
 - An OpenAI key, if you add one, is kept in Windows Credential Manager.
 
 ## Requirements
