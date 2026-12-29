@@ -3,7 +3,7 @@
   "id": "mimir",
   "name": "Mimir",
   "type": "app",
-  "description": "Ask Claude or ChatGPT over your game by voice or hotkey. Mimir keeps wake listening ready while larger speech models rest between questions.",
+  "description": "Ask Claude or ChatGPT without leaving your game. Hear the answer or place the card anywhere on your screen, then follow up by voice or text.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
