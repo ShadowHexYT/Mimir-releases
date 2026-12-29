@@ -3,7 +3,7 @@
   "id": "mimir",
   "name": "Mimir",
   "type": "app",
-  "description": "Press a key or say \"Hey Mimir\" to ask Claude or ChatGPT over your game. Get spoken answers, compare screenshots, check off pinned lists and track timers.",
+  "description": "Ask Claude or ChatGPT over your game by voice or hotkey. Mimir keeps wake listening ready while larger speech models rest between questions.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [

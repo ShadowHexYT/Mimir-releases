@@ -88,7 +88,7 @@ the text of the answer is sent to OpenAI to be spoken.
 
 If a voice says a name wrong, open "Fix how a word sounds" under Voice and write it the way it should sound.
 
-The speech files leave memory when you haven't asked anything for a few minutes. You can change how long that takes.
+Choose a wake phrase or use a key. With wake listening on, the larger speech models unload after one idle minute.
 
 ## What's private and what isn't
 
