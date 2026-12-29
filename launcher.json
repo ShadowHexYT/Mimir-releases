@@ -3,7 +3,7 @@
   "id": "mimir",
   "name": "Mimir",
   "type": "app",
-  "description": "Press a key or say \"Hey Mimir\", ask Claude or ChatGPT out loud, and hear a short answer over your game or anything else.",
+  "description": "Press a key or say \"Hey Mimir\" to ask Claude or ChatGPT over your game. Get spoken answers, compare screenshots, check off pinned lists and track timers.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
