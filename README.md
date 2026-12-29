@@ -29,7 +29,8 @@ mouse button. Left and right Ctrl, Shift, Alt and Win count as different keys, a
   press the key twice quickly instead.
 - The card shows only the newest question and answer, and closes 15 seconds after the answer ends. Resting your mouse on it
   holds it open. You can pick 5 to 60 seconds, or keep it open until you close it.
-- Drag the card to any spot on any screen, make its text smaller or larger, and make it see-through.
+- Drag the card to any spot on any screen, make its text smaller or larger, and make it see-through. Scroll up to
+  read earlier lines while the answer arrives. Scroll back to the bottom to follow along again.
 - **Ask "what is this?"**, "what am I looking at?" or "take a screenshot" to ask about what's on your screen. You can turn this off.
 - **Pin it.** Ask for "a list of materials for a Gauss minigun and pin it to my screen", or say "pin it" after an answer. Pins stay
   on your screen, even after a restart. Up to two fit, and a third one replaces the oldest. Say "unpin the materials", "unpin
@@ -62,10 +63,15 @@ Timers run up to 24 hours, 10 at most. They are only in memory, so closing Mimir
 
 ## The window
 
-The window is a game with the real card on it, and the settings float on the left. Change something and the card shows it right away.
-Drag the card to where answers should go, or press "Move it on my screen" to place it for real. It comes in dark and light.
+The Card page shows a preview that matches your display and leaves room for the taskbar. Click a spot or drag the card
+to move it. Use the arrow keys to adjust its position, or hold Shift to move one pixel at a time. The larger sample below
+shows the actual text size. Choose "Move it on my screen" to drag the card across displays.
 
-The question mark at the top opens Help: things you can say, fixes for common problems, patch notes, and a short tour.
+The bottom of the window shows what Mimir is doing. Select Stop during transcription to cancel a question.
+When Follow up appears, your next question will continue the conversation. The quick panel has the same controls.
+If timers push your lists out of view, select the pin count to jump to them.
+
+The question mark at the top opens Help with things you can say, fixes for common problems, patch notes and a short tour.
 "Test Mimir" in Help checks your account, speech files, microphone, voice and key one by one. What you say there isn't sent or saved.
 Mimir looks for updates every hour and tells you when one is ready. Nothing is installed until you press the button.
 
@@ -90,7 +96,8 @@ the text of the answer is sent to OpenAI to be spoken.
 
 If a voice says a name wrong, open "Fix how a word sounds" under Voice and write it the way it should sound.
 
-Choose a wake phrase or use a key. With wake listening on, the larger speech models unload after one idle minute.
+With wake listening on, the larger speech models unload after one idle minute. With it off, you can choose how long
+to keep the models in memory under Settings.
 
 ## What's private and what isn't
 
