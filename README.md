@@ -20,6 +20,8 @@ mouse button. Left and right Ctrl, Shift, Alt and Win count as different keys, a
   the sound first. It's off until you do, and the key always works.
 - The answer is read out loud as it's written, and a small card shows the text. You can turn either one off.
 - Answers are just the answer, usually a few words. Say "explain" when you want more.
+- **Follow up within a minute.** After the card fades, ask again by key, wake phrase or quick panel to continue the same conversation.
+  Each answer starts a new minute. This does not keep the microphone open. Closing the card yourself ends the chat.
 - **Press F9 while it's answering to stop it.** The text stays. Press it once more to ask a follow-up. The card has a Stop
   button too.
 - **Hold F9 for half a second to talk back and forth.** Mimir listens again after each answer, so you don't press anything between
