@@ -3,7 +3,7 @@
   "id": "mimir",
   "name": "Mimir",
   "type": "app",
-  "description": "Ask Claude or ChatGPT without leaving your game. Hear replies in one of eight local voices, place the answer card anywhere and follow up by voice or text.",
+  "description": "Ask Claude or ChatGPT without leaving your game. Hear replies in one of eight local voices, correct a question by voice and open sources from the answer card.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
