@@ -13,6 +13,8 @@ and recent chats.
 
 One key does everything. It starts as F9, and you can change it to almost any key, a combination, or a middle or side
 mouse button. Left and right Ctrl, Shift, Alt and Win count as different keys, and a right one works by itself.
+If you choose Right Ctrl alone, you can keep Shift or Left Ctrl held while you press it. The same works with the sides reversed.
+With a modifier as your talk key, release it to confirm Send or End chat. Combining it with a letter still works as a regular shortcut.
 
 - **Press F9, ask, and stop talking.** It sends by itself, or press F9 again to send right away. If you'd rather hold the key
   while you talk, change "Key works by" to Hold.
@@ -73,6 +75,7 @@ If timers push your lists out of view, select the pin count to jump to them.
 
 The question mark at the top opens Help with things you can say, fixes for common problems, patch notes and a short tour.
 "Test Mimir" in Help checks your account, speech files, microphone, voice and key one by one. What you say there isn't sent or saved.
+The microphone test and the listening card show the same waveform. Peaks follow your voice and the line flattens when you pause.
 Mimir looks for updates every hour and tells you when one is ready. Nothing is installed until you press the button.
 
 ## Your accounts
