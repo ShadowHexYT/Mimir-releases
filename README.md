@@ -6,7 +6,7 @@
 Mimir is for the quick question you don't want to open an app for, like what an item does while you're in a game. Ask out
 loud, listen, and get back to what you were doing.
 
-Mimir used to be called Aside. If you have Aside, its next update turns it into Mimir and keeps your settings, sign-ins, voices
+Mimir used to be called Aside. If you have Aside, its next update turns it into Mimir and keeps your settings, sign-ins
 and recent chats.
 
 ## How it works
@@ -89,10 +89,18 @@ from Anthropic or OpenAI and runs it, and then you log in. Nothing is installed 
 
 ## The voices
 
-Answers are read by one of five natural voices that run on your PC, for free. Ten older ones are there too if you like them better,
-as extra downloads. These are not the voices you hear in the Claude and ChatGPT apps: neither company lets other apps use those with a
-normal sign-in. If you want OpenAI's voices, you can add your own OpenAI API key under Accounts. OpenAI charges for that separately, and
-the text of the answer is sent to OpenAI to be spoken.
+Open **Voice** and press play next to a name. You can hear all eight new voices before downloading a pack.
+Choose a name, then download its pack when prompted. You can also set a different voice for each assistant.
+
+| Pack | Voices | Download |
+| --- | --- | --- |
+| Kokoro | June, Ellis, Clara, Theo and Heart | 350 MB |
+| Qwen 3 | Aiden, Serena and Ryan | 2.3 GB |
+
+Kokoro starts faster. Qwen 3 uses more memory and CPU and needs an x64 processor with AVX2, FMA and F16C.
+Both run locally. Mimir and Readout share the downloads on the same Windows account and keep separate settings.
+These are the only voices in Mimir. June is the default, or Aiden if only Qwen 3 is installed.
+Older voice choices switch to this default. Your game profiles and sign-ins stay in place.
 
 If a voice says a name wrong, open "Fix how a word sounds" under Voice and write it the way it should sound.
 
@@ -124,15 +132,15 @@ to keep the models in memory under Settings.
 - Agent mode is off by default. Say "Have Opus" or "Have Codex" followed by a task. Review the selected text file and task before sending
   them to the provider. Review the proposed edit before applying it. Jobs cannot run shell commands. Avoid sharing private files or secrets.
 - Exported settings include your instructions and game profiles. They exclude credentials and chat history.
-- An OpenAI key, if you add one, is kept in Windows Credential Manager.
+- Speech playback runs locally. Mimir no longer accesses keys saved for its former paid voices.
 
 ## Requirements
 
 - Windows 10 or Windows 11, 64-bit, and a microphone.
 - Claude Code (about 330 MB) or Codex (about 200 MB), and an account with one of them. Mimir can install either one for you.
 - An internet connection for the answers.
-- A one-time download for listening and speaking: about 555 MB with the most accurate listening file, or about 175 MB with the small
-  English one. The small one also shows your words on the card while you talk, so with both it's about 660 MB. The older voices are another 168 MB and 129 MB, only if you pick one.
+- The one-time listening download is about 488 MB for the most accurate model or 108 MB for the small English model.
+  The small model also shows your words on the card as you speak. For spoken answers, download Kokoro or Qwen 3 once.
   "Hey Mimir" needs another 17 MB, only if you turn it on.
 
 ## Credits
@@ -141,12 +149,10 @@ Mimir speaks and listens with work other people share:
 
 | What | By | License |
 | --- | --- | --- |
-| [Phonon](https://huggingface.co/gradium) | Gradium | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
-| [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) | Kyutai | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| [Voices from VCTK](https://datashare.ed.ac.uk/handle/10283/3443) | University of Edinburgh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| [Alba's voice](https://huggingface.co/kyutai/tts-voices) | Alba MacKenna | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| [Donated voices](https://huggingface.co/kyutai/tts-voices) | Kyutai's voice donations | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) | Supertone | OpenRAIL-M |
+| [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) | hexgrad | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | Qwen Team | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [qwentts.cpp](https://github.com/ServeurpersoCom/qwentts.cpp) | Serveurperso | MIT |
+| [Loqui English pronunciation](https://github.com/Awakened-Labs/loqui) | Awakened Labs | MIT |
 | [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | NVIDIA | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Listening for "Hey Mimir"](https://github.com/k2-fsa/icefall) | k2-fsa | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | k2-fsa | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
