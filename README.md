@@ -14,16 +14,24 @@ and recent chats.
 One key does everything. It starts as F9, and you can change it to almost any key, a combination, or a middle or side
 mouse button. Left and right Ctrl, Shift, Alt and Win count as different keys, and a right one works by itself.
 If you choose Right Ctrl alone, you can keep Shift or Left Ctrl held while you press it. The same works with the sides reversed.
-With a modifier as your talk key, release it to confirm Send or End chat. Combining it with a letter still works as a regular shortcut.
+In full-screen and borderless games, you can also start moving with WASD, the arrow keys or Space while holding your Ctrl talk key.
+With a modifier as your talk key, release it to confirm Send or End chat. Shortcuts such as Ctrl+C still work.
 
 - **Press F9, ask, and stop talking.** It sends by itself, or press F9 again to send right away. If you'd rather hold the key
-  while you talk, change "Key works by" to Hold.
+  while you talk, change "Key works by" to Hold. With automatic sending on, Mimir can recognize a short, complete
+  question during a pause and send after 0.6 seconds of quiet. If you hesitate, it waits the usual 0.9 seconds.
 - **Say "Hey Mimir"** instead of pressing the key, if you turn that on under Asking. Say your question right after it, or wait for
   the sound first. It's off until you do, and the key always works.
 - The answer is read out loud as it's written, and a small card shows the text. You can turn either one off.
+- **Check a source.** When a web answer includes useful references, select the source count on the card to see
+  up to two page titles and their domains. Select a title to open it in your browser. Mimir skips web addresses
+  when speaking. It doesn't load these pages in the background.
 - Answers are just the answer, usually a few words. Say "explain" when you want more.
 - **Follow up within a minute.** After the card fades, ask again by key, wake phrase or quick panel to continue the same conversation.
-  Each answer starts a new minute. This does not keep the microphone open. Closing the card yourself ends the chat.
+  The card says “Follow-up” when you continue. Each answer starts a new minute. This does not keep the microphone
+  open. Closing the card yourself ends the chat.
+- **Correct a misheard question.** Say “No, I meant Fallout 76” in the same conversation. Mimir uses your original
+  question and the corrected detail. After a chat ends, ask the full question again.
 - **Press F9 while it's answering to stop it.** The text stays. Press it once more to ask a follow-up. The card has a Stop
   button too.
 - **Hold F9 for half a second to talk back and forth.** Mimir listens again after each answer, so you don't press anything between
@@ -76,6 +84,11 @@ If timers push your lists out of view, select the pin count to jump to them.
 The question mark at the top opens Help with things you can say, fixes for common problems, patch notes and a short tour.
 "Test Mimir" in Help checks your account, speech files, microphone, voice and key one by one. What you say there isn't sent or saved.
 The microphone test and the listening card show the same waveform. Peaks follow your voice and the line flattens when you pause.
+If your selected microphone is missing, the card tells you when Mimir uses the Windows default. If your mic disconnects
+mid-question, reconnect it and ask again. The microphone test checks the input you selected.
+Try several taps and holds in the key test, then pause for two seconds to see the results. The test reports canceled presses
+and missing releases. While this page is visible you can compare CPU and memory readings, see how long opening the mic took
+and check the time from sending to the first spoken answer. A search announcement doesn't count.
 Mimir looks for updates every hour and tells you when one is ready. Nothing is installed until you press the button.
 
 ## Your accounts
@@ -129,7 +142,7 @@ to keep the models in memory under Settings.
   "Pictures" to stop it.
 - Your recent chats are saved on your PC as plain text: the last 10, unless you change that. Delete one, clear them all, or turn
   it off under Recent. Recordings and pictures are never saved.
-- Answers to quick questions in a game are remembered for six hours, in memory only, so asking again is instant. They go when you close
+- With Recent on, answers to repeat game questions and their sources stay in memory for up to six hours. They go when you close
   Mimir, delete or clear recent chats, or turn Recent off.
 - What you pin is saved on your PC as plain text until you unpin it. Turning off Recent doesn't change that.
 - Optional game memory includes up to four earlier exchanges with the same assistant in the same game window. It expires after 30 idle minutes.
