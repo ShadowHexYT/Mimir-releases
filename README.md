@@ -46,7 +46,8 @@ With a modifier as your talk key, release it to confirm Send or End chat. Shortc
   on your screen, even after a restart. Up to two fit, and a third one replaces the oldest. Say "unpin the materials", "unpin
   everything", or unpin from the quick panel. While the quick panel is open, drag a pinned list anywhere on any screen. Select its title in the panel to check off items or adjust width and opacity.
 - Pick a model for Claude and one for ChatGPT under Asking.
-- When a picture helps, it shows with the answer. You can turn pictures off.
+- Ask “Who’s in TWICE?” and follow up with “Show me photos of them.” Mimir can show up to 12 labeled photos on the card. Scroll to see more.
+- Ask “What does The Fixer look like in Fallout 76?” for a real item image. Name the game if Mimir doesn’t already know it. Pictures depend on the public pages available. Open Sources for linked profiles and item pages.
 - **Recent** keeps your last 10 chats so you can read them again. Keep up to 50, or none.
 - Shift+F9 opens the quick panel, an optional small overlay for typing a question or changing a setting. Games need to run in
   windowed or borderless mode.
@@ -138,8 +139,7 @@ to keep the models in memory under Settings.
   screenshot". Claude and ChatGPT can't ask for one. It shows the whole screen, so check what's open first. It goes along with that one
   question. Optional screen awareness also recognizes questions like "Should I equip this?" in games. It keeps the last screen
   in memory for up to five minutes so you can compare it with the next one. The card says "Looked at your screen" when it happened.
-- When an answer comes with a picture, its subject is looked up on Wikipedia and Openverse, so they see that search. Turn off
-  "Pictures" to stop it.
+- With Pictures on, Mimir can send a subject to Wikipedia and Openverse and load images from their public hosts or a direct image link. When you ask for photos, it can also look up a group on KProfiles or an item on a game wiki or Wowhead. Those sites see the group, game or item requested. Mimir keeps the pictures in memory and leaves them out of Recent. Turn off Pictures under Card to stop these lookups.
 - Your recent chats are saved on your PC as plain text: the last 10, unless you change that. Delete one, clear them all, or turn
   it off under Recent. Recordings and pictures are never saved.
 - With Recent on, answers to repeat game questions and their sources stay in memory for up to six hours. They go when you close
