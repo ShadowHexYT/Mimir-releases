@@ -90,7 +90,9 @@ mid-question, reconnect it and ask again. The microphone test checks the input y
 Try several taps and holds in the key test, then pause for two seconds to see the results. The test reports canceled presses
 and missing releases. While this page is visible you can compare CPU and memory readings, see how long opening the mic took
 and check the time from sending to the first spoken answer. A search announcement doesn't count.
-Mimir looks for updates every hour and tells you when one is ready. Nothing is installed until you press the button.
+Mimir checks for updates every hour. In Mimir, you choose when to install them. If you enable automatic updates in
+FrozenKingdom, it can also update Mimir in the background. Windows briefly closes the running copy during installation.
+Mimir then returns to the tray without opening Settings. If you quit Mimir before the update, it stays closed.
 
 ## Your accounts
 
