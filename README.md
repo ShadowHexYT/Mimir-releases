@@ -99,6 +99,8 @@ Choose a name, then download its pack when prompted. You can also set a differen
 
 Kokoro starts faster. Qwen 3 uses more memory and CPU and needs an x64 processor with AVX2, FMA and F16C.
 Both run locally. Mimir and Readout share the downloads on the same Windows account and keep separate settings.
+Mimir keeps one voice pack in memory at a time. The first reply after switching packs may take a little longer.
+Switching voices within the same pack avoids that wait. Both downloads stay on your PC.
 These are the only voices in Mimir. June is the default, or Aiden if only Qwen 3 is installed.
 Older voice choices switch to this default. Your game profiles and sign-ins stay in place.
 
