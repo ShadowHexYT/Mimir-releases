@@ -90,6 +90,7 @@ You can also open the quick panel and select **Talk** with the text box empty.
 The microphone test and the listening card show the same waveform. Peaks follow your voice and the line flattens when you pause.
 If your selected microphone is missing, the card tells you when Mimir uses the Windows default. If your mic disconnects
 mid-question, reconnect it and ask again. The microphone test checks the input you selected.
+If Windows takes more than five seconds to open your microphone, try a different input in Mimir or reconnect the device.
 Try several taps and holds in the key test, then pause for two seconds to see the results. The test reports canceled presses
 and missing releases. While this page is visible you can compare CPU and memory readings, see how long opening the mic took
 and check the time from sending to the first spoken answer. A search announcement doesn't count.
