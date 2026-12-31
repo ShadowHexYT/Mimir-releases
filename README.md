@@ -14,6 +14,7 @@ and recent chats.
 One key does everything. It starts as F9, and you can change it to almost any key, a combination, or a middle or side
 mouse button. Left and right Ctrl, Shift, Alt and Win count as different keys, and a right one works by itself.
 If you choose Right Ctrl alone, you can keep Shift or Left Ctrl held while you press it. The same works with the sides reversed.
+When one Ctrl key is your talk shortcut, Mimir uses Windows keyboard events to catch missed presses and releases without polling.
 In full-screen and borderless games, you can also start moving with WASD, the arrow keys or Space while holding your Ctrl talk key.
 With a modifier as your talk key, release it to confirm Send or End chat. Shortcuts such as Ctrl+C still work.
 
@@ -84,6 +85,8 @@ If timers push your lists out of view, select the pin count to jump to them.
 
 The question mark at the top opens Help with things you can say, fixes for common problems, patch notes and a short tour.
 "Test Mimir" in Help checks your account, speech files, microphone, voice and key one by one. What you say there isn't sent or saved.
+If the talk key stops responding, use **Help → Test Mimir → Key** to try a few taps without opening the microphone.
+You can also open the quick panel and select **Talk** with the text box empty.
 The microphone test and the listening card show the same waveform. Peaks follow your voice and the line flattens when you pause.
 If your selected microphone is missing, the card tells you when Mimir uses the Windows default. If your mic disconnects
 mid-question, reconnect it and ask again. The microphone test checks the input you selected.
