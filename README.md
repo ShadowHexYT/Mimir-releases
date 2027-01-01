@@ -57,9 +57,14 @@ With a modifier as your talk key, release it to confirm Send or End chat. Shortc
 
 ## Find something on your screen
 
+To check the overlay first, move the pointer onto your game. Say **“Test the ring”** or type it in the quick panel.
+Look for a gold ring around the pointer for five seconds. This check takes no screenshot and sends nothing to an assistant.
+The typed command works while signed out. If you don't see a ring, try borderless or windowed mode.
+
 Keep the app or game in focus and say “Circle the workbench” or “Locate the vendor on my screen.”
 That request gives Mimir permission to send **one still of the entire active display** to your selected assistant,
 even with **General screen questions** off. Say “without a screenshot” to skip sharing.
+For smaller targets, name the part of the screen, as in “Find the marker on my minimap” or “Circle the selected item on my Pip-Boy.”
 Mimir remembers the window and display from the start of your question. If either changes before the still is ready, ask again with the target in front.
 
 If the assistant spots the target, a gold ring marks it for five seconds. You can click through the ring.
@@ -149,7 +154,10 @@ If Windows takes more than five seconds to open your microphone, try a different
 Try several taps and holds in the key test, then pause for two seconds to see the results. The test reports canceled presses
 and missing releases. While this page is visible you can compare CPU and memory readings, see how long opening the mic took
 and check the time from sending to the first spoken answer. A search announcement doesn't count.
-If a request stops, look for the stage that failed. These readings stay in memory without questions, answers, recordings or screenshots.
+**Since launch** counts questions sent to an assistant. A retry through a second assistant counts once.
+Canceled questions are separate from failures. After three text replies you can see the median time to first text for up to 31 recent replies.
+After sleep, look here to see whether a reply has arrived since Windows woke up.
+If a request stops, look for the stage that failed. These readings reset when Mimir quits and contain no questions, answers, recordings or screenshots.
 Putting Windows to sleep ends the active conversation. When you wake the PC, Mimir reconnects its shortcuts and audio.
 It only resumes waiting for the wake phrase if you enabled it.
 Mimir checks for updates every hour. In Mimir, you choose when to install them. If you enable automatic updates in
