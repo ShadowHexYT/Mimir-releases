@@ -3,7 +3,7 @@
   "id": "mimir",
   "name": "Mimir",
   "type": "app",
-  "description": "Ask Claude or ChatGPT over your game, circle items on screen or save notes by voice. Ask about your lists and Mimir reads matching entries on this PC.",
+  "description": "Ask Claude, ChatGPT, Gemini, Grok, Meta AI or a local model over your game. Hear answers, circle items on screen and keep notes by voice.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
