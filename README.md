@@ -1,7 +1,7 @@
 <p align="center"><img src="icon.png" width="128" alt="Mimir"></p>
 
 <h1 align="center">Mimir</h1>
-<p align="center">Press a key, ask Claude or ChatGPT out loud, hear the answer.</p>
+<p align="center">Press a key, ask your assistant out loud and hear the answer.</p>
 
 Mimir is for the quick question you don't want to open an app for, like what an item does while you're in a game. Ask out
 loud, listen, and get back to what you were doing.
@@ -48,7 +48,8 @@ With a modifier as your talk key, release it to confirm Send or End chat. Shortc
 - **Pin it.** Ask for "a list of materials for a Gauss minigun and pin it to my screen", or say "pin it" after an answer. Pins stay
   on your screen, even after a restart. Up to two fit, and a third one replaces the oldest. Say "unpin the materials", "unpin
   everything", or unpin from the quick panel. While the quick panel is open, drag a pinned list anywhere on any screen. Select its title in the panel to check off items or adjust width and opacity.
-- Pick a model for Claude and one for ChatGPT in **Settings → Answers & search → Advanced**.
+- Pick a connected assistant on **Everyday** or in the quick panel. Set Claude and ChatGPT models in **Settings → Answers & search → Advanced**.
+  Choose Gemini, Grok, Meta AI and local models under **Settings → Manage accounts**.
 - Ask “Who’s in TWICE?” and follow up with “Show me photos of them.” Enable **Pictures** in **Settings → Answers & search** to see up to 12 labeled photos. Scroll to see more. Try “Paste those here” to ask again.
 - Ask “What does The Fixer look like in Fallout 76?” for a real item image. Name the game if Mimir doesn’t already know it. Pictures depend on the public pages available. Open Sources for linked profiles and item pages.
 - **Recent** keeps your last 10 chats so you can read them again. Keep up to 50, or none.
@@ -101,7 +102,7 @@ Open **Screen & games** from **Everyday**. Turn on **General screen questions** 
 ## Read a picture from the web
 
 In **Settings → Answers & search**, turn on **Pictures** and **Search the web**. When a search depends on a visual detail,
-Claude or ChatGPT can inspect a public image from the results. Mimir can also look for a labeled illustration
+a cloud model that supports pictures can inspect a public image from the results. Mimir can also look for a labeled illustration
 in a guide the assistant cites. These lookups don't capture your screen.
 
 - Ask “Find a Fallout 76 map online and circle Vault 76.” If the assistant can locate it, the gold ring appears on the map in the answer card.
@@ -132,7 +133,10 @@ Press the key and say one of these commands.
 | "Try again" | Retries a recent plain-text question with the same assistant. After a failure you have one minute. Ask again explicitly for a screen or picture. |
 | "Open my microphone settings" | Opens the microphone picker. You can also say “Open voice settings” or “Take me to the talk shortcut.” |
 | "Ask ChatGPT instead" | Asks ChatGPT your last question. For a screen location, switch assistants and ask again. |
-| "Switch to Claude" | Uses that one from now on |
+| "Switch to Gemini" or "Use Muse Spark" | Sets a connected assistant as your default |
+| "Ask Grok instead" | Asks Grok the last question once |
+| "Use the local model" | Switches to your chosen model on this PC |
+| "Open Gemini settings" | Opens its connection in Mimir |
 | "Pin it" or "unpin it" | Keeps the answer on your screen, or takes it off |
 | "Set a timer for 10 minutes" | Plays a sound and shows the card when it's up |
 | "Remind me to check the oven in 10 minutes" | The same, with your reminder on the card |
@@ -191,9 +195,38 @@ Mimir then returns to the tray without opening Settings. If you quit Mimir befor
 
 ## Your accounts
 
-Pick Claude or ChatGPT on **Everyday** and change it whenever you like. To manage sign-ins, search for **Assistant accounts**.
-You only need the assistant you use, and you don't need an API key.
+Open **Settings → Manage accounts** or press **Ctrl+K** and type an assistant's name. Select a row to manage its connection.
+Use **Talk to** to choose who answers. You can change that choice on Everyday and in the quick panel.
+Use **Voice → Advanced** for a different voice per assistant and **Screen & games** for per-game choices.
 
+### Gemini, Grok and Meta AI
+
+1. Get a developer key from [Google AI Studio](https://aistudio.google.com/apikey), the [xAI console](https://console.x.ai/team/default/api-keys)
+   or the [Meta Model API dashboard](https://dev.meta.ai/). Meta AI uses the Muse Spark family. Your provider controls access and API charges.
+2. Paste the key into the matching assistant's field and choose **Find models**. Pick a chat model and select **Connect**.
+3. Choose the assistant under **Talk to**. To change models, use **Find models** again, choose one and select **Save changes**.
+
+Your provider can charge separately for API usage and web search. Model access, search and image support vary.
+Mimir saves new keys in Windows Credential Manager. **Disconnect** removes the saved connection and its key from this PC.
+To revoke a key with its provider, use the provider's own dashboard.
+
+### Local
+
+Start your model server on this PC, then choose **Local**. Mimir supports [Ollama](https://docs.ollama.com/) on port 11434,
+[LM Studio](https://lmstudio.ai/docs/developer) on 1234 and [llama.cpp](https://github.com/ggml-org/llama.cpp/tree/master/tools/server) on 8080.
+For another local server that supports `/v1/models` and streaming `/v1/chat/completions`, select **Other local server**
+and enter its port (1024–65535). Use the Ollama preset for port 11434. If your server needs a token, enter it in the server token field.
+Only the loopback address `127.0.0.1` is accepted. Verify which program owns the port before sending a key or a question.
+
+Select **Find models**, choose an installed chat model, select **Connect** and set **Talk to** to **Local**.
+If no models appear, check that the server is running and has a model ready. Mimir doesn't launch a server or install a model.
+Screen questions need a model that accepts images. Local skips web search, public photo lookups and automatic retries to other assistants.
+Mimir sends requests only to the selected server on this PC. Choose a server and model you trust to process requests locally.
+Mimir filters out Ollama cloud models and checks the selected model again before sending a question.
+
+### Claude and ChatGPT
+
+These two use your existing sign-ins without an API key.
 Mimir works through the command line apps from Anthropic (`claude`) and OpenAI (`codex`). It starts with the account they're
 already signed in to on your PC, the same one T3 Code uses. Under Accounts you can log in with a different account that
 only Mimir uses, log out, or go back to the PC's own sign-in. None of that changes your other apps. You log in on Anthropic's
@@ -235,8 +268,9 @@ choose how long to keep the models in memory under **Settings → App & privacy 
 - "Hey Mimir" is off unless you turn it on. Then your microphone is on all the time, Windows shows it as in use, and Bluetooth
   headphones can sound worse. Your PC listens for those words by itself and keeps only the last few seconds, in memory. Nothing
   is sent unless you said them. When off, the wake detector stays unloaded. The separate interruption option opens the microphone during spoken answers. Use headphones to reduce echo.
-- The text of your question goes to Anthropic or OpenAI, because that's who answers it. Their own privacy rules apply
-  to what they receive. What you write under "About you" goes along with every question.
+- Your selected assistant receives the question, any active chat context, and instructions you write in **About you**.
+  Cloud requests go to Anthropic, OpenAI, Google, xAI or Meta. Their data policies apply. Mimir requests no stored responses
+  from Grok and Meta AI and manages follow-ups in memory. Your local server controls how it handles its requests.
 - **Detect my game** sends the name of a full-screen game with your question. It doesn't look at other windows.
 - Only your words can request a screenshot. Check what's visible on the whole display before asking. The card says
   “Looked at your screen” when Mimir shares it. A direct request to circle or locate something on screen shares one still
@@ -255,17 +289,17 @@ choose how long to keep the models in memory under **Settings → App & privacy 
   Mimir, delete or clear recent chats, or turn Recent off.
 - What you pin is saved on your PC as plain text until you unpin it. Turning off Recent doesn't change that.
 - Optional game memory includes up to four earlier exchanges with the same assistant in the same game window. It expires after 30 idle minutes.
-- Auto routing may choose either assistant for new text questions. A retry can share the question, game and instructions with both services.
-- **Review file edits** is off by default. Turn it on in **Settings → App & privacy → Advanced**. Say "Have Opus" or "Have Codex" followed by a task. Review the selected text file and task before sending
+- Only Claude and ChatGPT take part in Auto or automatic retries. A retry can share the question, game and instructions with both services.
+- **Review file edits** is off by default. Turn it on in **Settings → App & privacy → Advanced**. Say "Have Opus", "Have Codex", "Have Gemini" or "Have the local model" followed by a task. Review the selected text file and task before sending
   them to the provider. Review the proposed edit before applying it. Jobs cannot run shell commands. Avoid sharing private files or secrets.
-- Exported settings include your instructions and game profiles. They exclude credentials and chat history.
+- Exported settings include your instructions and game profiles. They exclude connections, keys and chat history.
 - Speech playback runs locally. Mimir no longer accesses keys saved for its former paid voices.
 
 ## Requirements
 
 - Windows 10 or Windows 11, 64-bit, and a microphone.
-- Claude Code (about 330 MB) or Codex (about 200 MB), and an account with one of them. Mimir can install either one for you.
-- An internet connection for the answers.
+- One assistant connection. Use Claude Code (about 330 MB), Codex (about 200 MB), a supported cloud API or your own local server.
+- Internet access for initial speech downloads, cloud answers, web pictures and updates. Local answers can work offline with an installed model.
 - The one-time listening download is about 488 MB for the most accurate model or 108 MB for the small English model.
   The small model also shows your words on the card as you speak. For spoken answers, download Kokoro or Qwen 3 once.
   "Hey Mimir" needs another 17 MB, only if you turn it on.
