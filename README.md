@@ -44,15 +44,27 @@ With a modifier as your talk key, release it to confirm Send or End chat. Shortc
 - Drag the card to any spot on any screen, make its text smaller or larger, and make it see-through. Scroll up to
   read earlier lines while the answer arrives. Scroll back to the bottom to follow along again.
 - **Ask "what is this?"**, "what am I looking at?" or "take a screenshot" to ask about what's on your screen. You can turn this off.
+- **Ask Mimir to point something out.** Say or type “Circle the settings button on my screen” or “Show me where to click.” With **See my screen when I ask** on, Mimir sends a still image of the active display to your selected assistant. A gold ring marks one location for five seconds and lets clicks pass through. It can miss, especially if the target moves. It never clicks for you.
 - **Pin it.** Ask for "a list of materials for a Gauss minigun and pin it to my screen", or say "pin it" after an answer. Pins stay
   on your screen, even after a restart. Up to two fit, and a third one replaces the oldest. Say "unpin the materials", "unpin
   everything", or unpin from the quick panel. While the quick panel is open, drag a pinned list anywhere on any screen. Select its title in the panel to check off items or adjust width and opacity.
 - Pick a model for Claude and one for ChatGPT under Asking.
-- Ask “Who’s in TWICE?” and follow up with “Show me photos of them.” Mimir can show up to 12 labeled photos on the card. Scroll to see more.
+- Ask “Who’s in TWICE?” and follow up with “Show me photos of them.” With **Pictures** on under **Card**, Mimir can show up to 12 labeled photos. Scroll to see more. Try “Paste those here” to ask again.
 - Ask “What does The Fixer look like in Fallout 76?” for a real item image. Name the game if Mimir doesn’t already know it. Pictures depend on the public pages available. Open Sources for linked profiles and item pages.
 - **Recent** keeps your last 10 chats so you can read them again. Keep up to 50, or none.
 - Shift+F9 opens the quick panel, an optional small overlay for typing a question or changing a setting. Games need to run in
   windowed or borderless mode.
+
+## Draw over your screen
+
+Move your pointer to the display you want to annotate and press **Shift+F2**. Your desktop stays live. Drawing works without a microphone, screenshot or assistant. In games, use windowed or borderless mode.
+
+- Drag the grip to move the toolbar. Choose a tool or press **1–6** for pen, arrow, circle, rectangle, highlighter or eraser. Pick a color and line width.
+- Hold **Shift** as you draw for straight pen and highlighter strokes, snapped arrows, perfect circles and squares. **Ctrl+Z** undoes a change, including Clear. **Ctrl+Shift+Z** redoes it.
+- Choose **Done** or press the shortcut again to leave the marks visible and use the app underneath. Press the same shortcut on that display to edit them again.
+- While drawing, **Esc** or **Close** removes that display’s drawings and closes its toolbar. Nothing is saved when you quit Mimir.
+
+Change **Draw on screen** under **Asking**. If Shift+F2 already belongs to Talk or the quick panel, it stays assigned there. Choose a different drawing key.
 
 ## Things you can say
 
@@ -146,7 +158,7 @@ to keep the models in memory under Settings.
   screenshot". Claude and ChatGPT can't ask for one. It shows the whole screen, so check what's open first. It goes along with that one
   question. Optional screen awareness also recognizes questions like "Should I equip this?" in games. It keeps the last screen
   in memory for up to five minutes so you can compare it with the next one. The card says "Looked at your screen" when it happened.
-- With Pictures on, Mimir can send a subject to Wikipedia and Openverse and load images from their public hosts or a direct image link. When you ask for photos, it can also look up a group on KProfiles or an item on a game wiki or Wowhead. Those sites see the group, game or item requested. Mimir keeps the pictures in memory and leaves them out of Recent. Turn off Pictures under Card to stop these lookups.
+- With Pictures on, Mimir can send a subject to Wikipedia, Wikimedia Commons and Openverse and load images from their public hosts or a direct image link. When you ask for photos, it can also look up a group on KProfiles or an item on a game wiki or Wowhead. Those sites see the group, game or item requested. Mimir keeps the pictures in memory and leaves them out of Recent. Turn off Pictures under Card to stop these lookups.
 - Your recent chats are saved on your PC as plain text: the last 10, unless you change that. Delete one, clear them all, or turn
   it off under Recent. Recordings and pictures are never saved.
 - With Recent on, answers to repeat game questions and their sources stay in memory for up to six hours. They go when you close
