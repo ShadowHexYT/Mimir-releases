@@ -15,11 +15,12 @@ One key does everything. It starts as F9, and you can change it to almost any ke
 mouse button. Left and right Ctrl, Shift, Alt and Win count as different keys, and a right one works by itself.
 If you choose Right Ctrl alone, you can keep Shift or Left Ctrl held while you press it. The same works with the sides reversed.
 When one Ctrl key is your talk shortcut, Mimir uses keyboard events to catch quick taps and holds without polling.
-It checks the background listener when you leave Settings or close the quick panel.
+It checks the background listener when you leave Settings or close the quick panel, and restarts it if the listener exits.
 In full-screen and borderless games, you can also start moving with WASD, the arrow keys or Space while holding your Ctrl talk key.
 With a modifier as your talk key, release it to confirm Send or End chat. Shortcuts such as Ctrl+C still work.
 
-- **Press F9, ask, and stop talking.** It sends by itself, or press F9 again to send right away. To hold the key
+- **Press F9, ask, and stop talking.** “Starting mic” means Windows is still opening the input. Speak when the waveform appears.
+  Press Stop to cancel a slow start. Your question sends by itself, or press F9 again to send right away. To hold the key
   while you talk, choose **Everyday → Talk mode → Hold to talk**. With automatic sending on, Mimir can recognize a short, complete
   question during a pause and send after 0.6 seconds of quiet. If you hesitate, it waits the usual 0.9 seconds.
 - **Say "Hey Mimir"** with wake listening enabled. Turn it on from **Everyday**, then say the phrase and your question
@@ -32,10 +33,11 @@ With a modifier as your talk key, release it to confirm Send or End chat. Shortc
 - **Follow up within a minute.** After the card fades, ask again by key, wake phrase or quick panel to continue the same conversation.
   The card says “Follow-up” when you continue. Each answer starts a new minute. This does not keep the microphone
   open. Closing the card yourself ends the chat.
-- **Correct a misheard question.** Say “No, I meant Fallout 76” in the same conversation. Mimir uses your original
+- **Correct a misheard question.** Say or type “No, I meant Fallout 76” in the same conversation. Mimir uses your original
   question and the corrected detail. After a chat ends, ask the full question again.
-- **Press F9 while it's answering to stop it.** The text stays. Press it once more to ask a follow-up. The card has a Stop
-  button too.
+- **Interrupt an answer.** In Tap to talk, tap F9 to stop a reply and keep the text. Hold through the reply to start a
+  conversation immediately after the half-second hold. In Hold to talk, start your next question by holding F9 as usual.
+  You can also type in the quick panel and press Enter before the answer finishes.
 - **Hold F9 for half a second to talk back and forth.** Mimir listens again after each answer, so you don't press anything between
   questions. Press F9 to end it, or say "that's all". It also ends after 30 seconds without a word. In **Hold to talk** mode,
   press the key twice quickly instead.
@@ -58,6 +60,7 @@ With a modifier as your talk key, release it to confirm Send or End chat. Shortc
 Keep the app or game in focus and say “Circle the workbench” or “Locate the vendor on my screen.”
 That request gives Mimir permission to send **one still of the entire active display** to your selected assistant,
 even with **General screen questions** off. Say “without a screenshot” to skip sharing.
+Mimir remembers the window and display from the start of your question. If either changes before the still is ready, ask again with the target in front.
 
 If the assistant spots the target, a gold ring marks it for five seconds. You can click through the ring.
 Keep the view steady while you wait. The ring won't follow a moving target, and switching apps or moving
@@ -73,6 +76,7 @@ in a guide the assistant cites. These lookups don't capture your screen.
 
 - Ask “Find a Fallout 76 map online and circle Vault 76.” If the assistant can locate it, the gold ring appears on the map in the answer card.
 - After a photo appears, ask “Read the first picture” or “What does the sign in that photo say?” in the same conversation.
+- With a map on the card, “Circle Vault 76” refers to the map. Say “on my screen” to point to the live display instead.
 - In the quick panel, paste a direct public HTTPS image link with a request like “Translate this image.” Use a JPG, PNG, WebP or GIF link without a query string or a sign-in. Choose an image up to 4 MB and 12 megapixels, with neither side over 7,680 pixels.
 
 ## Draw over your screen
@@ -94,7 +98,9 @@ Press the key and say one of these commands.
 | --- | --- |
 | "Say that again" | Reads the last answer again |
 | "Slower" or "faster" | Changes how fast it talks and reads the answer again |
-| "Shorter" | The same answer in fewer words |
+| "Shorter" or "make that shorter" | Condenses the current answer into one sentence |
+| "Try again" | Retries a recent plain-text question with the same assistant. After a failure you have one minute. Ask again explicitly for a screen or picture. |
+| "Open my microphone settings" | Opens the microphone picker. You can also say “Open voice settings” or “Take me to the talk shortcut.” |
 | "Ask ChatGPT instead" | Asks ChatGPT your last question. For a screen location, switch assistants and ask again. |
 | "Switch to Claude" | Uses that one from now on |
 | "Pin it" or "unpin it" | Keeps the answer on your screen, or takes it off |
@@ -134,6 +140,7 @@ If timers push your lists out of view, select the pin count to jump to them.
 The question mark at the top opens Help with things you can say, fixes for common problems, patch notes and a short tour.
 "Test Mimir" in Help checks your account, speech files, microphone, voice and key one by one. What you say there isn't sent or saved.
 If the talk key stops responding, use **Help → Test Mimir → Key** to try a few taps without opening the microphone.
+The shortcut status describes the background listener. A ready listener still needs the keyboard to send the key you chose.
 If the quick panel still opens, you can select **Talk** with the text box empty to start listening without the talk key.
 The microphone test and the listening card show the same waveform. Peaks follow your voice and the line flattens when you pause.
 If your selected microphone is missing, the card tells you when Mimir uses the Windows default. If your mic disconnects
@@ -142,6 +149,9 @@ If Windows takes more than five seconds to open your microphone, try a different
 Try several taps and holds in the key test, then pause for two seconds to see the results. The test reports canceled presses
 and missing releases. While this page is visible you can compare CPU and memory readings, see how long opening the mic took
 and check the time from sending to the first spoken answer. A search announcement doesn't count.
+If a request stops, look for the stage that failed. These readings stay in memory without questions, answers, recordings or screenshots.
+Putting Windows to sleep ends the active conversation. When you wake the PC, Mimir reconnects its shortcuts and audio.
+It only resumes waiting for the wake phrase if you enabled it.
 Mimir checks for updates every hour. In Mimir, you choose when to install them. If you enable automatic updates in
 FrozenKingdom, it can also update Mimir in the background. Windows briefly closes the running copy during installation.
 Mimir then returns to the tray without opening Settings. If you quit Mimir before the update, it stays closed.
@@ -184,6 +194,8 @@ choose how long to keep the models in memory under **Settings → App & privacy 
 ## What's private and what isn't
 
 - Your voice is turned into text on your PC. The recording never leaves it and is never saved.
+- If Windows blocks erasing Recent, Mimir tells you. Use **Retry erase** when the file is available again.
+  If Mimir can't read existing settings, it leaves them and your history alone. Restore access and restart Mimir.
 - "Hey Mimir" is off unless you turn it on. Then your microphone is on all the time, Windows shows it as in use, and Bluetooth
   headphones can sound worse. Your PC listens for those words by itself and keeps only the last few seconds, in memory. Nothing
   is sent unless you said them. When off, the wake detector stays unloaded. The separate interruption option opens the microphone during spoken answers. Use headphones to reduce echo.
