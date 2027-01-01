@@ -55,6 +55,31 @@ With a modifier as your talk key, release it to confirm Send or End chat. Shortc
 - Shift+F9 opens the quick panel, an optional small overlay for typing a question or changing a setting. Games need to run in
   windowed or borderless mode.
 
+## Memories
+
+Say **“Remember that Eviction Notice is worth doing.”** Mimir adds your words to **Quick notes** on this PC and
+confirms the save. You can also type these commands into the quick panel. To keep the text of the answer you just
+heard, say **“Remember this.”**
+
+| Say or type | What Mimir does |
+| --- | --- |
+| “Add Eviction Notice to my Fallout 76 events list” | Creates the list if needed and adds one line. |
+| “Add Radiation Rumble to that list” | Adds to the list you just used. Follow up within a minute. |
+| “Should I do Eviction Notice?” | Quotes a matching note. With no match, the question can go to your assistant. |
+| “Is Eviction Notice on my list?” | Checks only your saved notes, even if nothing matches. |
+| “What about Tea Time?” | Checks the same list for another item. |
+| “Read my Fallout 76 events list” | Reads and shows the list. Open Memories for the rest of a long note. |
+| “Pin my Fallout 76 events list” | Keeps a separate copy visible over your game. |
+| “Open my notes” | Opens the notebook in Mimir. |
+
+Choose the **notebook** beside Recent or press **Ctrl+K** and search for **Memories**. You can search titles
+and text, add a line, or choose **Edit** to rename, change or delete a note. Use one line per item when making
+a list. Include words like “always join” or “skip” to hear your reason when you ask about the event.
+
+If several notes match, repeat your question with the full list name. A pin is a snapshot, so edits and deletions
+leave the pinned copy alone. Unpin it separately in the quick panel. Pins fit a 60-character title and up to
+20 lines of 160 characters each.
+
 ## Find something on your screen
 
 To check the overlay first, move the pointer onto your game. Say **“Test the ring”** or type it in the quick panel.
@@ -120,7 +145,7 @@ Timers run up to 24 hours, 10 at most. They are only in memory, so closing Mimir
 ## The window
 
 **Everyday** puts your talk, quick panel and drawing shortcuts next to your assistant, voice and answer controls.
-Turn **Start with Windows** on or off at the bottom. **Recent** and **Help** are in the title bar.
+Turn **Start with Windows** on or off at the bottom. **Memories**, **Recent** and **Help** are in the title bar.
 
 Press **Ctrl+K** in the Mimir window or use **Find a setting** to search by name. Choose a result to open the right group, including any hidden
 **Advanced** options. You can also browse the six groups under **Settings**.
@@ -202,6 +227,9 @@ choose how long to keep the models in memory under **Settings → App & privacy 
 ## What's private and what isn't
 
 - Your voice is turned into text on your PC. The recording never leaves it and is never saved.
+- Mimir writes notes you ask it to remember to `%APPDATA%\app.aside.desktop\memories.json` as plain text.
+  The notebook stays separate from Recent, temporary game memory and settings backups. Saving and looking up
+  notes happen on this PC. Mimir does not add saved notes to assistant prompts. Clearing Recent leaves notes intact.
 - If Windows blocks erasing Recent, Mimir tells you. Use **Retry erase** when the file is available again.
   If Mimir can't read existing settings, it leaves them and your history alone. Restore access and restart Mimir.
 - "Hey Mimir" is off unless you turn it on. Then your microphone is on all the time, Windows shows it as in use, and Bluetooth
