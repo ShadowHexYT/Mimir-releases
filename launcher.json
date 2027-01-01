@@ -3,7 +3,7 @@
   "id": "mimir",
   "name": "Mimir",
   "type": "app",
-  "description": "Ask Claude or ChatGPT without leaving your game. Have Mimir circle an item on screen, read a web image or mark a map. Draw live with Shift+F2.",
+  "description": "Ask Claude or ChatGPT over your game. Interrupt an answer, ask a follow-up, or have Mimir circle an item on screen or on a web map. Draw live with Shift+F2.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
