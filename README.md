@@ -98,6 +98,12 @@ Keep the view steady while you wait. The ring won't follow a moving target, and 
 the window clears it. In games, use windowed or borderless mode.
 
 Open **Screen & games** from **Everyday**. Turn on **General screen questions** for broader questions like “What am I looking at?” or “What is this?”
+Try “Take a picture of my screen and read the question.” Mimir sends a fresh view with your question, even if **Pictures** and **Search the web** are off.
+For a multiple-choice question, ask which choice is correct. If the text is too small, zoom in and say **“Look now.”**
+
+With **General screen questions** on, “Look again” works within a minute of a direct screen answer in the same conversation.
+Each request shares one new still of the same display with the same window in front. After asking for a ring, you can move the map
+and say “Look now” to check the same target. If you switch windows or displays, name the target in a new screen request.
 
 ## Read a picture from the web
 
