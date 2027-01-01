@@ -3,7 +3,7 @@
   "id": "mimir",
   "name": "Mimir",
   "type": "app",
-  "description": "Ask Claude or ChatGPT over your game. Interrupt an answer, ask a follow-up, or have Mimir circle an item on screen or on a web map. Draw live with Shift+F2.",
+  "description": "Ask Claude or ChatGPT over your game, follow up by voice, or circle an item on screen or on a web map. Say “Test the ring” to check the overlay without sharing your screen.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
