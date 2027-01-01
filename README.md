@@ -19,15 +19,15 @@ It checks the background listener when you leave Settings or close the quick pan
 In full-screen and borderless games, you can also start moving with WASD, the arrow keys or Space while holding your Ctrl talk key.
 With a modifier as your talk key, release it to confirm Send or End chat. Shortcuts such as Ctrl+C still work.
 
-- **Press F9, ask, and stop talking.** It sends by itself, or press F9 again to send right away. If you'd rather hold the key
-  while you talk, change "Key works by" to Hold. With automatic sending on, Mimir can recognize a short, complete
+- **Press F9, ask, and stop talking.** It sends by itself, or press F9 again to send right away. To hold the key
+  while you talk, choose **Everyday → Talk mode → Hold to talk**. With automatic sending on, Mimir can recognize a short, complete
   question during a pause and send after 0.6 seconds of quiet. If you hesitate, it waits the usual 0.9 seconds.
-- **Say "Hey Mimir"** instead of pressing the key, if you turn that on under Asking. Say your question right after it, or wait for
-  the sound first. It's off until you do, and the key always works.
+- **Say "Hey Mimir"** with wake listening enabled. Turn it on from **Everyday**, then say the phrase and your question
+  together or wait for the sound. Wake listening is off by default. The key always works.
 - The answer is read out loud as it's written, and a small card shows the text. You can turn either one off.
 - **Check a source.** When a web answer includes useful references, select the source count on the card to see
   up to two page titles and their domains. Select a title to open it in your browser. Mimir skips web addresses
-  when speaking. It doesn't load these pages in the background.
+  when speaking. Opening the source list doesn't load the pages.
 - Answers are just the answer, usually a few words. Say "explain" when you want more.
 - **Follow up within a minute.** After the card fades, ask again by key, wake phrase or quick panel to continue the same conversation.
   The card says “Follow-up” when you continue. Each answer starts a new minute. This does not keep the microphone
@@ -37,23 +37,43 @@ With a modifier as your talk key, release it to confirm Send or End chat. Shortc
 - **Press F9 while it's answering to stop it.** The text stays. Press it once more to ask a follow-up. The card has a Stop
   button too.
 - **Hold F9 for half a second to talk back and forth.** Mimir listens again after each answer, so you don't press anything between
-  questions. Press F9 to end it, or say "that's all". It also ends after 30 seconds without a word. If "Key works by" is set to Hold,
+  questions. Press F9 to end it, or say "that's all". It also ends after 30 seconds without a word. In **Hold to talk** mode,
   press the key twice quickly instead.
 - The card shows only the newest question and answer, and closes 15 seconds after the answer ends. Resting your mouse on it
   holds it open. You can pick 5 to 60 seconds, or keep it open until you close it.
 - Drag the card to any spot on any screen, make its text smaller or larger, and make it see-through. Scroll up to
   read earlier lines while the answer arrives. Scroll back to the bottom to follow along again.
-- **Ask "what is this?"**, "what am I looking at?" or "take a screenshot" to ask about what's on your screen. You can turn this off.
-- **Ask Mimir to point something out.** Say or type “Circle the settings button on my screen” or “Show me where to click.” With **See my screen when I ask** on, Mimir sends a still image of the active display to your selected assistant. A gold ring marks one location for five seconds and lets clicks pass through. It can miss, especially if the target moves. It never clicks for you.
 - **Pin it.** Ask for "a list of materials for a Gauss minigun and pin it to my screen", or say "pin it" after an answer. Pins stay
   on your screen, even after a restart. Up to two fit, and a third one replaces the oldest. Say "unpin the materials", "unpin
   everything", or unpin from the quick panel. While the quick panel is open, drag a pinned list anywhere on any screen. Select its title in the panel to check off items or adjust width and opacity.
-- Pick a model for Claude and one for ChatGPT under Asking.
-- Ask “Who’s in TWICE?” and follow up with “Show me photos of them.” With **Pictures** on under **Card**, Mimir can show up to 12 labeled photos. Scroll to see more. Try “Paste those here” to ask again.
+- Pick a model for Claude and one for ChatGPT in **Settings → Answers & search → Advanced**.
+- Ask “Who’s in TWICE?” and follow up with “Show me photos of them.” Enable **Pictures** in **Settings → Answers & search** to see up to 12 labeled photos. Scroll to see more. Try “Paste those here” to ask again.
 - Ask “What does The Fixer look like in Fallout 76?” for a real item image. Name the game if Mimir doesn’t already know it. Pictures depend on the public pages available. Open Sources for linked profiles and item pages.
 - **Recent** keeps your last 10 chats so you can read them again. Keep up to 50, or none.
 - Shift+F9 opens the quick panel, an optional small overlay for typing a question or changing a setting. Games need to run in
   windowed or borderless mode.
+
+## Find something on your screen
+
+Keep the app or game in focus and say “Circle the workbench” or “Locate the vendor on my screen.”
+That request gives Mimir permission to send **one still of the entire active display** to your selected assistant,
+even with **General screen questions** off. Say “without a screenshot” to skip sharing.
+
+If the assistant spots the target, a gold ring marks it for five seconds. You can click through the ring.
+Keep the view steady while you wait. The ring won't follow a moving target, and switching apps or moving
+the window clears it. In games, use windowed or borderless mode.
+
+Open **Screen & games** from **Everyday**. Turn on **General screen questions** for broader questions like “What am I looking at?” or “What is this?”
+
+## Read a picture from the web
+
+In **Settings → Answers & search**, turn on **Pictures** and **Search the web**. When a search depends on a visual detail,
+Claude or ChatGPT can inspect a public image from the results. Mimir can also look for a labeled illustration
+in a guide the assistant cites. These lookups don't capture your screen.
+
+- Ask “Find a Fallout 76 map online and circle Vault 76.” If the assistant can locate it, the gold ring appears on the map in the answer card.
+- After a photo appears, ask “Read the first picture” or “What does the sign in that photo say?” in the same conversation.
+- In the quick panel, paste a direct public HTTPS image link with a request like “Translate this image.” Use a JPG, PNG, WebP or GIF link without a query string or a sign-in. Choose an image up to 4 MB and 12 megapixels, with neither side over 7,680 pixels.
 
 ## Draw over your screen
 
@@ -64,18 +84,18 @@ Move your pointer to the display you want to annotate and press **Shift+F2**. Yo
 - Choose **Done** or press the shortcut again to leave the marks visible and use the app underneath. Press the same shortcut on that display to edit them again.
 - While drawing, **Esc** or **Close** removes that display’s drawings and closes its toolbar. Nothing is saved when you quit Mimir.
 
-Change **Draw on screen** under **Asking**. If Shift+F2 already belongs to Talk or the quick panel, it stays assigned there. Choose a different drawing key.
+To change the shortcut, open **Everyday → Draw on screen**. If Shift+F2 already belongs to Talk or the quick panel, it stays assigned there. Choose a different drawing key.
 
 ## Things you can say
 
-Press the key and say one of these instead of a question:
+Press the key and say one of these commands.
 
 | Say | What happens |
 | --- | --- |
 | "Say that again" | Reads the last answer again |
 | "Slower" or "faster" | Changes how fast it talks and reads the answer again |
 | "Shorter" | The same answer in fewer words |
-| "Ask ChatGPT instead" | Sends your last question to the other one |
+| "Ask ChatGPT instead" | Asks ChatGPT your last question. For a screen location, switch assistants and ask again. |
 | "Switch to Claude" | Uses that one from now on |
 | "Pin it" or "unpin it" | Keeps the answer on your screen, or takes it off |
 | "Set a timer for 10 minutes" | Plays a sound and shows the card when it's up |
@@ -87,6 +107,21 @@ Press the key and say one of these instead of a question:
 Timers run up to 24 hours, 10 at most. They are only in memory, so closing Mimir ends them.
 
 ## The window
+
+**Everyday** puts your talk, quick panel and drawing shortcuts next to your assistant, voice and answer controls.
+Turn **Start with Windows** on or off at the bottom. **Recent** and **Help** are in the title bar.
+
+Press **Ctrl+K** in the Mimir window or use **Find a setting** to search by name. Choose a result to open the right group, including any hidden
+**Advanced** options. You can also browse the six groups under **Settings**.
+
+| Group | Main controls | Advanced |
+| --- | --- | --- |
+| Shortcuts | Talk mode, keys, automatic sending, wake listening | Custom wake phrase, interruptions, sounds |
+| Voice & microphone | Voice, microphone, speakers, speed, volume | Assistant voices, pronunciation, noise reduction, speech recognition |
+| Answers & search | Assistant, accounts, answer length, web search, pictures | Models, retries, tone, About you |
+| Answer card | Display, position, text size, opacity, time on screen | Live words, reading time, pins, timers |
+| Screen & games | General screen questions, game detection, hints, spoilers | In-game screen questions, game memory, profiles |
+| App & privacy | Startup, recent chats, theme, low memory mode, updates | Backups, file edits, speech files, memory timeout, first-time setup |
 
 The Card page shows a preview that matches your display and leaves room for the taskbar. Click a spot or drag the card
 to move it. Use the arrow keys to adjust its position, or hold Shift to move one pixel at a time. The larger sample below
@@ -113,7 +148,8 @@ Mimir then returns to the tray without opening Settings. If you quit Mimir befor
 
 ## Your accounts
 
-Pick Claude or ChatGPT in the window and change it whenever you like. You only need the one you use, and you don't need an API key.
+Pick Claude or ChatGPT on **Everyday** and change it whenever you like. To manage sign-ins, search for **Assistant accounts**.
+You only need the assistant you use, and you don't need an API key.
 
 Mimir works through the command line apps from Anthropic (`claude`) and OpenAI (`codex`). It starts with the account they're
 already signed in to on your PC, the same one T3 Code uses. Under Accounts you can log in with a different account that
@@ -126,7 +162,7 @@ from Anthropic or OpenAI and runs it, and then you log in. Nothing is installed 
 ## The voices
 
 Open **Voice** and press play next to a name. You can hear all eight new voices before downloading a pack.
-Choose a name, then download its pack when prompted. You can also set a different voice for each assistant.
+Choose a name, then download its pack when prompted. In **Voice → Advanced** you can set a different voice for each assistant.
 
 | Pack | Voices | Download |
 | --- | --- | --- |
@@ -140,10 +176,10 @@ Switching voices within the same pack avoids that wait. Both downloads stay on y
 These are the only voices in Mimir. June is the default, or Aiden if only Qwen 3 is installed.
 Older voice choices switch to this default. Your game profiles and sign-ins stay in place.
 
-If a voice says a name wrong, open "Fix how a word sounds" under Voice and write it the way it should sound.
+If a voice says a name wrong, open **Voice → Advanced → Pronunciation** and write it the way it should sound.
 
-With wake listening on, the larger speech models unload after one idle minute. With it off, you can choose how long
-to keep the models in memory under Settings.
+With wake listening or **Low memory mode** on, the larger speech models unload after one idle minute. When both are off,
+choose how long to keep the models in memory under **Settings → App & privacy → Advanced → Unload models after**.
 
 ## What's private and what isn't
 
@@ -153,20 +189,26 @@ to keep the models in memory under Settings.
   is sent unless you said them. When off, the wake detector stays unloaded. The separate interruption option opens the microphone during spoken answers. Use headphones to reduce echo.
 - The text of your question goes to Anthropic or OpenAI, because that's who answers it. Their own privacy rules apply
   to what they receive. What you write under "About you" goes along with every question.
-- "Know what I'm playing" sends the name of a full-screen game with your question. It doesn't look at other windows.
-- A picture of your screen is taken only when your words ask for it, such as "what is this?", "what am I looking at?" or "take a
-  screenshot". Claude and ChatGPT can't ask for one. It shows the whole screen, so check what's open first. It goes along with that one
-  question. Optional screen awareness also recognizes questions like "Should I equip this?" in games. It keeps the last screen
-  in memory for up to five minutes so you can compare it with the next one. The card says "Looked at your screen" when it happened.
-- With Pictures on, Mimir can send a subject to Wikipedia, Wikimedia Commons and Openverse and load images from their public hosts or a direct image link. When you ask for photos, it can also look up a group on KProfiles or an item on a game wiki or Wowhead. Those sites see the group, game or item requested. Mimir keeps the pictures in memory and leaves them out of Recent. Turn off Pictures under Card to stop these lookups.
-- Your recent chats are saved on your PC as plain text: the last 10, unless you change that. Delete one, clear them all, or turn
-  it off under Recent. Recordings and pictures are never saved.
+- **Detect my game** sends the name of a full-screen game with your question. It doesn't look at other windows.
+- Only your words can request a screenshot. Check what's visible on the whole display before asking. The card says
+  “Looked at your screen” when Mimir shares it. A direct request to circle or locate something on screen shares one still
+  even with **General screen questions** off. Mimir doesn't keep that still for comparisons.
+- With **General screen questions**, **Detect my game** and **In-game screen questions** on,
+  “Should I equip this?” can also send your screen. Mimir keeps the last game screenshot in memory for up to five minutes
+  so you can say “Compare this to the last one.”
+- With **Pictures** on, Mimir can send a subject to Wikipedia, Wikimedia Commons and Openverse or look up a group
+  on KProfiles or an item on a game wiki or Wowhead. Those sites see the subject you requested.
+- With **Pictures** and **Search the web** on, Mimir can load a cited guide or direct image link and send a public image
+  to your assistant to answer a visual question. Mimir keeps images in memory and leaves them out of Recent.
+  Turn off **Pictures** in **Settings → Answers & search** to stop image lookups.
+- By default, Mimir keeps your last 10 chats on your PC as plain text. Open **Recent** to delete one, clear them all
+  or stop keeping chats. Recordings and pictures are never saved.
 - With Recent on, answers to repeat game questions and their sources stay in memory for up to six hours. They go when you close
   Mimir, delete or clear recent chats, or turn Recent off.
 - What you pin is saved on your PC as plain text until you unpin it. Turning off Recent doesn't change that.
 - Optional game memory includes up to four earlier exchanges with the same assistant in the same game window. It expires after 30 idle minutes.
 - Auto routing may choose either assistant for new text questions. A retry can share the question, game and instructions with both services.
-- Agent mode is off by default. Say "Have Opus" or "Have Codex" followed by a task. Review the selected text file and task before sending
+- **Review file edits** is off by default. Turn it on in **Settings → App & privacy → Advanced**. Say "Have Opus" or "Have Codex" followed by a task. Review the selected text file and task before sending
   them to the provider. Review the proposed edit before applying it. Jobs cannot run shell commands. Avoid sharing private files or secrets.
 - Exported settings include your instructions and game profiles. They exclude credentials and chat history.
 - Speech playback runs locally. Mimir no longer accesses keys saved for its former paid voices.
